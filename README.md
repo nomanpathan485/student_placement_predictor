@@ -37,5 +37,8 @@ python app.py
 3. Open browser
 http://127.0.0.1:5000/
 
+for working visted the post below
+https://www.linkedin.com/posts/noman-pathan-791b19372_python-machinelearning-flask-activity-7463563337721643008--eCY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFxbth0BI3m_7zUqkn_faHda_rPzyaq4QLk
+
 ## Author
 Noaman
